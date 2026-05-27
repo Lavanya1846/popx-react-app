@@ -1,0 +1,44 @@
+.account-header {
+  background-color: white;
+  padding: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.account-content {
+  padding: 20px;
+  background-color: #f7f7f7;
+  min-height: 100vh;
+}
+
+.profile-section {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.profile-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.profile-email {
+  font-size: 14px;
+  color: #555;
+}
+
+.profile-text {
+  line-height: 24px;
+  color: #444;
+  font-size: 14px;
+  border-bottom: 1px dashed #dcdcdc;
+  padding-bottom: 20px;
+}
